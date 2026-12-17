@@ -2,6 +2,77 @@
 
 Every change in every version, in plain words. Download on [CurseForge](https://www.curseforge.com/projects/1790001).
 
+## v1.8.0 (2026-12-16)
+
+### New
+
+- Options: New tooltip shows dropdown names that are cut short.
+- Gear Swapper: New Profession Gear puts on your tool as you craft.
+- Macros: New Disenchant macro that puts on your staff first.
+- UI Tweaks: New Light Up Debuffs for Death Wish and Reckless Swings.
+- Options: New Move mode outlines every frame to drag and nudge.
+- Notifications: New Lava Jump bar that times your jumps over lava.
+- EUI Enhancements: New chat line when your UI addon update breaks a feature.
+- Consumables List: New Height setting, corner resize, close and minimize.
+- Notifications: New Detach switches free each alert part to move alone.
+- Notifications: New Timer, Count and Label sizes and timer color for icons.
+- Target Debuffs: New Timer and Count size settings.
+- EUI Enhancements: New Healer Mana Anchor keeps healer mana in place.
+- Notifications: New Missing Buffs row asks for raid buffs and blessings.
+- Consumables List: New Count Mail adds items waiting in your mail.
+- Consumables List: New Raid Specific switch adds boss-only items.
+- Reports: New Scale slider in the report window's title bar.
+- Notifications: New Anchor To pins alerts to your Player or Target Frame.
+- Notifications: New Grow setting keeps one edge of Missing Buffs in place.
+
+### Changed
+
+- Consumables List: Consumables is now called Consumables List.
+- Consumables List: Show In is now one checklist of groups and resting.
+- Consumables List: Items pick by type for your spec, keeping your adds.
+- Windows: Anchor To and drag snapping now include damage meters.
+- Windows: The title now sits on the frame a window grows up from.
+- Group Tools: Auto Role now sets Feral bear druids to Tank.
+- Quests: Item Turn-Ins now learns repeatable quests on first open.
+- Target Debuffs: Debuffs on your target now show whoever cast them.
+- Options: Each Lock now names the frames it locks.
+- UI Tweaks: The Loot Switcher now follows the UI Tweaks Lock.
+- Group Tools: Death alerts now move clear of res and summon bars.
+- Macros: Cancel Buffs now also takes off Propellerstorm.
+- Windows: Long report tables now scroll instead of shrinking.
+- Timers: Countdowns over 5 minutes now read whole minutes, like 36m.
+- Notifications: The Top Row now moves down into an empty Bottom Row.
+- Batch Craft Timer: Now in UI Tweaks and sits under any cast bar.
+- Options: Auto Purchase and Consumables List now sit under Automation.
+- Consumables List: Each spec keeps its own list and swaps when you respec.
+- Consumables List: Starting lists hold what raiders of your spec really use.
+
+### Fixed
+
+- Notifications: Fixed Gained alerts staying on screen until you move
+- Battle Shout: Fixed groupmates listed as missing another warrior's shout
+- Notifications: Fixed Low Health showing on while its card was off
+- Notifications: Fixed Missing Buffs counting groupmates in another zone
+- Macros: Fixed Follow picking a groupmate in another zone
+- Quests: Fixed Item Turn-Ins at NPCs that show a quest list
+- Item Tracker: Fixed used items reading as on cooldown in dungeons
+- Notifications: Fixed alert timers ignoring Timer size and color changes
+- Target Debuffs: Fixed slots for groupmates in another zone
+- Target Debuffs: Fixed icons staying gray in raid boss fights
+- Custom Auras: Fixed Given By alerts from givers in another zone
+- Tank Cooldowns: Fixed bars from groupmates in another zone
+- Group Tools: Fixed death alerts and res bars from other zones
+- Chat: Fixed the same message repeating on every key press
+- Gear Swapper: Fixed false swap failure warnings on a slow server
+- Quests: Fixed My Quests waiting for you to press Continue
+- Macros: Fixed tank shield picks favoring block chance over armor
+- Macros: Fixed weapon picks ignoring set bonuses and enchants
+- Gear Swapper: Fixed upgrade picks overrating crit and hit
+- Rep Goal: Fixed the window showing when you're already Exalted
+- UI Tweaks: Fixed a Lua error on hidden whispers in dungeons
+- Consumables List: Fixed items showing while their type dropdown read None
+- Consumables List: Fixed listing items your level or professions can't use yet
+
 ## v1.7.0 (2026-12-05)
 
 ### New
